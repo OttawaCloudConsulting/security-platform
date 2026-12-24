@@ -273,7 +273,7 @@ jobs:
       # by mutable tag — ADR-004's SHA-pin guarantee stops at the action boundary,
       # this residual risk is accepted for this phase (T-15-13).
       - name: Run Checkov
-        uses: bridgecrewio/checkov-action@fbad74212186c2f7e34d7c9ca11520926da12d14  # v12.3150.0
+        uses: bridgecrewio/checkov-action@172e92467db810283fc976574dcdd08a704bc432  # v12.3151.0
         continue-on-error: ${{ env.GATE_MODE == 'report-only' }}  # D-04 / Phase 18 CICD-06: native failing behaviour tolerated at step level
         with:
           directory: .
